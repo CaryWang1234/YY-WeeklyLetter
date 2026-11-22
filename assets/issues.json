@@ -717,6 +717,29 @@
           "view": "optimized/耀阳周报26-11-3/2.webp?v=487ae8393e"
         }
       ]
+    },
+    {
+      "id": "2026-11-04",
+      "name": "耀阳周报26-11-4",
+      "folder": "耀阳周报26-11-4",
+      "year": 2026,
+      "month": 11,
+      "issue": 4,
+      "cover": {
+        "src": "reports/耀阳周报26-11-4/1.png?v=31d5a86444",
+        "view": "optimized/耀阳周报26-11-4/1.webp?v=f41a7a6753",
+        "thumb": "optimized/耀阳周报26-11-4/1.thumb.webp?v=34bd04557b"
+      },
+      "pages": [
+        {
+          "src": "reports/耀阳周报26-11-4/1.png?v=31d5a86444",
+          "view": "optimized/耀阳周报26-11-4/1.webp?v=f41a7a6753"
+        },
+        {
+          "src": "reports/耀阳周报26-11-4/2.png?v=b5e008510a",
+          "view": "optimized/耀阳周报26-11-4/2.webp?v=559df69cbd"
+        }
+      ]
     }
   ]
 }
