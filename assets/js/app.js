@@ -364,6 +364,34 @@
     nextIssueBtn.title = next ? `下一期:${next.name}` : '已经是最新一期';
   }
 
+  /* ---------- 新年倒数 ---------- */
+  function renderCountdown() {
+    const wrap = $('#countdown');
+    const kicker = $('#cd-kicker');
+    const daysEl = $('#cd-days');
+    const cap = $('#cd-cap');
+    const fillEl = $('#cd-fill');
+    const noteEl = $('#cd-note');
+    if (!wrap || !daysEl) return;
+
+    const now = new Date();
+    const year = now.getFullYear();
+    const target = new Date(year + 1, 0, 1, 0, 0, 0);
+    const msLeft = target - now;
+    if (msLeft <= 0) { wrap.hidden = true; return; }
+
+    const days = Math.ceil(msLeft / 86400000);
+    const yearStart = new Date(year, 0, 1, 0, 0, 0);
+    const pct = Math.min(100, Math.max(0, ((now - yearStart) / (target - yearStart)) * 100));
+
+    kicker.textContent = `${year} 倒数`;
+    daysEl.textContent = String(days);
+    cap.textContent = `距离 ${year + 1} 年元旦`;
+    fillEl.style.width = `${pct.toFixed(1)}%`;
+    noteEl.textContent = `${year} 已走过 ${Math.floor(pct)}%`;
+    wrap.hidden = false;
+  }
+
   /* ---------- 交互 ---------- */
   function wireEvents() {
     prevIssueBtn.addEventListener('click', () => {
@@ -399,6 +427,7 @@
   /* ---------- 启动 ---------- */
   function boot() {
     wireEvents();
+    renderCountdown();
     fetch(MANIFEST_URL, { cache: 'no-cache' })
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
