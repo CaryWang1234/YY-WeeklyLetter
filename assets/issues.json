@@ -763,6 +763,29 @@
           "view": "optimized/耀阳周报26-11-5/2.webp?v=a1b71d2b3f"
         }
       ]
+    },
+    {
+      "id": "2026-12-01",
+      "name": "耀阳周报26-12-1",
+      "folder": "耀阳周报26-12-1",
+      "year": 2026,
+      "month": 12,
+      "issue": 1,
+      "cover": {
+        "src": "reports/耀阳周报26-12-1/1.png?v=c49ea55b6d",
+        "view": "optimized/耀阳周报26-12-1/1.webp?v=cff68cc265",
+        "thumb": "optimized/耀阳周报26-12-1/1.thumb.webp?v=b6293608fe"
+      },
+      "pages": [
+        {
+          "src": "reports/耀阳周报26-12-1/1.png?v=c49ea55b6d",
+          "view": "optimized/耀阳周报26-12-1/1.webp?v=cff68cc265"
+        },
+        {
+          "src": "reports/耀阳周报26-12-1/2.png?v=a4301edf03",
+          "view": "optimized/耀阳周报26-12-1/2.webp?v=c356b573d8"
+        }
+      ]
     }
   ]
 }
